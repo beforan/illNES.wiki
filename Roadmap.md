@@ -16,11 +16,6 @@
 The following opcodes are implemented but not confirmed working (or, I believe, in the case of branches, confirmed **not** working):
 
 * **Accumulator** mode ops: `LSR`
-* **Relative** mode ops: Branches
-    * currently i'm just adding the 8-bit value read from memory to PC
-    * do I need to check the sign bit and work out whether we're jumping backwards or forwards? (I think I might!)
-    * oooor...should it be wrapping round inside an 8-bit value? hmm, something is definitely up though.
-    * Tests 3 and 4 should execute correctly
 * **Indirect** mode ops: `JMP`
     * Test 5 should execute correctly
 
