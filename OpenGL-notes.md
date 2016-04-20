@@ -33,7 +33,7 @@ https://launchpad.net/glew-cmake GLEW binaries!
 Oh, one thing you could do to be fancy would be to simply supply the width & height of the window, and the number of pixels W & H, to the vertex shader as a uniform. Then you could perform the scaling calculation in the shader – in C++-land, you’d then just need to update the uniform, rather than recalculating any geometry. sounds a nice idea. (GLSL is totes cool, really!)
 
 - Create an array of vertices, giving the corners of each pixel. For a display of W x H pixels, this will require (W+1) x (H+1) vertices.
-  - In W, the top left is set as the origin using glOrtho( ) with the bottom & top params switched around (see `Window::[setUpViewport()](https://bitbucket.org/hallstein/w/src/131d727b91522aa95f66ddbb196c5ff80a05943f/Window.cpp?at=default)`) nice!
+  - In W, the top left is set as the origin using glOrtho( ) with the bottom & top params switched around (see `Window::setUpViewport()` https://bitbucket.org/hallstein/w/src/131d727b91522aa95f66ddbb196c5ff80a05943f/Window.cpp?at=default)) nice!
   - Could update the vertices on window resize, multiplying each x coord by `window_width/W` and each y coord by `window_height/H`. Scaling!
 - Create an array of elements to draw 1 quads per pixel, using the vertex array:
   - To draw pixel `(i,j)` using a QUAD, the four elements (indices in the vertex data) are:
