@@ -31,7 +31,7 @@ Long term, the NES PPU will want writing, and quite possibly sometime in the fut
 
 ### SDL
 qndDisplay is based on SDL currently.
-I'd like to first see it based on either [OpenGL](https://hackpad.com/CD0fgTKztfL#OpenGL-notes) directly
+I'd like to first see it based on either [OpenGL](https://github.com/beforan/illNES/wiki/OpenGL-notes) directly
 or Ben's [Gridded Pixel Renderer](https://bitbucket.org/hallstein/griddedpixelrenderer)
  as an interim (but more modern and homegrown) solution rather than relying on SDL (though SDL is proven...)
 
