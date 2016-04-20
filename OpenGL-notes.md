@@ -53,8 +53,10 @@ Oh, one thing you could do to be fancy would be to simply supply the width & hei
 - Create an array of colour values for each element. Since each 4 values are the same (across a single pixel, we have uniform colour!) we just want a W x H x 4 array of colours (say, for RGBA, a W x H x 16 array of floats).
 - To update a pixel, set the appropriate group of 4 sets of 4 values in the colour array to the required values. i.e. for pixel `i,j`:
 
+```c++
     struct colour *c = colours[j*W + i];
     c->r = 0.525;
     c->g = 0.187;
     c->b = 0.886;
     c->a = 1.0;
+```
