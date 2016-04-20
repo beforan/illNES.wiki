@@ -14,7 +14,7 @@ https://launchpad.net/glew-cmake GLEW binaries!
   - Use a single rect (2 triangles), and colour it in the fragment shader, by passing an object thereto, and updating it each frame, for instance as:
     - a texture, and glTex(Sub?)Image2D [some internets suggest it may be faster to invalidate the previously bound texture and allocate a new one each frame]
     - [some other type of thing](http://stackoverflow.com/questions/7954927/glsl-passing-a-list-of-values-to-fragment-shader)
-  - Use a flat interpolation qualifier and the gloriously entitled Provoking Vertex to achieve constant colour across primitives [1, 2, 3] – sadly not ES-compatible
+  - Use a flat interpolation qualifier and the gloriously entitled Provoking Vertex to achieve constant colour across primitives [[1](https://www.opengl.org/wiki/Type_Qualifier_(GLSL)#Interpolation_qualifiers), [2](http://www.geeks3d.com/20130514/opengl-interpolation-qualifiers-glsl-tutorial/), [3](http://www.opengl.org/wiki/Provoking_Vertex#Provoking_vertex)] – sadly not ES-compatible
     - Did get the flat shading successfully on the go with a tri-strip, wherein each single triangle was differently flat coloured.
       - I thought it would treat the complete tri-strip as a single primitive, and flat colour the whole thing based on the provocative vertex.
       - I was wrong; each independent tri in the strip independently gets fragment shaded independently, from its own independent provoking vertex, independently on an independent basis.
