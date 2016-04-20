@@ -37,18 +37,20 @@ Oh, one thing you could do to be fancy would be to simply supply the width & hei
   - Could update the vertices on window resize, multiplying each x coord by `window_width/W` and each y coord by `window_height/H`. Scaling!
 - Create an array of elements to draw 1 quads per pixel, using the vertex array:
   - To draw pixel `(i,j)` using a QUAD, the four elements (indices in the vertex data) are:
-    - (W+1) * j + i
-    - (W+1) * j + i + 1
-    - (W+1) * (j + 1) + i
-    - (W+1) * (j+1) + i + 1
+    - `(W+1) * j + i`
+    - `(W+1) * j + i + 1`
+    - `(W+1) * (j + 1) + i`
+    - `(W+1) * (j+1) + i + 1`
   - So we create an array of these, 4 per pixel:
 
+```c++
     for (j=0; j < H, ++j)
         for (i=0; i < W; ++i)
             elements[j*W + i] = (W+1) * j + i;
             elements[j*W + i + 1] = (W+1) * j + i + 1;
             elements[j*W + i + 2] = (W+1) * (j+1) + i;
         elements[j*W + i + 2] = (W+1) * (j+1) + i + 1;
+```
 
 - Create an array of colour values for each element. Since each 4 values are the same (across a single pixel, we have uniform colour!) we just want a W x H x 4 array of colours (say, for RGBA, a W x H x 16 array of floats).
 - To update a pixel, set the appropriate group of 4 sets of 4 values in the colour array to the required values. i.e. for pixel `i,j`:
