@@ -1,8 +1,8 @@
-[Home](Home.md)
+[Home](Home)
 
 # C++
 
 Docs from the old C++ version
 
-- [OpenGL notes](Cpp_OpenGL.md)
-- [Roadmap (abandoned)](Cpp_Roadmap.md)
+- [OpenGL notes](Cpp_OpenGL)
+- [Roadmap (abandoned)](Cpp_RoadMap)
