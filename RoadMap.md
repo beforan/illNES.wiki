@@ -7,9 +7,7 @@ Because this is short term it basically just roadmaps the CPU development for no
 # CPU
 
 - [x] BaseMemoryInterface
-- [ ] Addressing Modes
-  - [ ] Implied / Accumulator
-  - [ ] Other
+- [x] Addressing Modes
 - [ ] Instruction set
-  - [ ] NOP
+  - [x] NOP
   - [ ] Other
