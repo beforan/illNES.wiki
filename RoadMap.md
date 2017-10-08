@@ -12,10 +12,10 @@ All CPU work is managed in the `MOS6502` Project.
 
 Milestones are listed below (and sometimes grouped)
 
-- [x] BaseMemoryInterface
+- [x] Barebones CPU
 - [x] Addressing Modes
 - [ ] Instruction set
-  - [ ] Implied Mode only
+  - [x] Implied Mode only
   - [ ] Memory / Register ops
   - [ ] Bitwise / Math ops
   - [ ] Branches
